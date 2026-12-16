@@ -126,9 +126,7 @@ export function Header() {
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className={`fixed inset-x-0 top-0 z-50 border-b border-white/10 transition-all duration-300 ${
-        scrolled ? "bg-black/95 shadow-lg backdrop-blur-md" : "bg-black/20"
-      }`}
+      className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black shadow-lg"
     >
       <div className="section-shell flex min-h-[82px] items-center gap-6">
         {/* Logo */}
