@@ -144,7 +144,7 @@ export function Header() {
           />
           <div className="hidden sm:block">
             <div className="font-sans text-xl font-extrabold uppercase tracking-wide text-white">
-              abc
+              PRINCE GROUP
             </div>
             <div className="font-sans text-s font-extrabold uppercase tracking-wide text-white">
               OF BUSINESS
